@@ -1,0 +1,72 @@
+{
+  "annotation_guidelines": {
+    "aspects": [
+      "quality - build, materials, durability",
+      "design - appearance, style, aesthetics",
+      "price - cost, value, affordability",
+      "shipping - delivery, packaging",
+      "service - customer support, help",
+      "usability - ease of use, user experience",
+      "performance - speed, efficiency, functionality",
+      "size - dimensions, fit, portability",
+      "battery - power, charging (if applicable)",
+      "screen - display quality (if applicable)",
+      "general - overall product opinion"
+    ],
+    "sentiments": [
+      "positive - favorable opinion",
+      "negative - unfavorable opinion",
+      "neutral - balanced or unclear opinion"
+    ],
+    "annotation_format": {
+      "review_id": "unique identifier",
+      "text": "full review text",
+      "aspects": [
+        {
+          "aspect": "aspect_name",
+          "sentiment": "positive/negative/neutral",
+          "start": "start_character_position",
+          "end": "end_character_position",
+          "text_span": "actual_text_mentioning_aspect"
+        }
+      ]
+    }
+  },
+  "sample_annotations": [
+    {
+      "review_id": "example_1",
+      "text": "Great phone with excellent camera quality but battery life is poor",
+      "aspects": [
+        {
+          "aspect": "general",
+          "sentiment": "positive",
+          "start": 0,
+          "end": 11,
+          "text_span": "Great phone"
+        },
+        {
+          "aspect": "quality",
+          "sentiment": "positive",
+          "start": 17,
+          "end": 42,
+          "text_span": "excellent camera quality"
+        },
+        {
+          "aspect": "battery",
+          "sentiment": "negative",
+          "start": 47,
+          "end": 67,
+          "text_span": "battery life is poor"
+        }
+      ]
+    }
+  ],
+  "instructions": [
+    "1. Read each review carefully",
+    "2. Identify all mentioned product aspects",
+    "3. Determine sentiment for each aspect",
+    "4. Mark character positions for text spans",
+    "5. Use 'general' for overall product opinions",
+    "6. Be consistent in aspect categorization"
+  ]
+}

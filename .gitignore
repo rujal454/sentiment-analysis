@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.DS_Store
+.cache/
+.streamlit/
+.kagglehub_cache/
+.absa_cache/
+# Data artifacts
+absa_results.csv
+processed_reviews.csv
+simple_absa_evaluation.png
+advanced_absa_evaluation.png
+# Notebook checkpoints
+.ipynb_checkpoints/
